@@ -1,0 +1,22 @@
+John Doe
+Python Developer
+Email: john.doe@example.com | Phone: +91-9876543210
+
+Professional Summary:
+Experienced Python Developer with 3+ years of hands-on experience in building scalable web applications using Django and Flask. Proficient in REST API integration, database management, and containerization using Docker.
+
+Technical Skills:
+- Programming: Python, Django, Flask, JavaScript, HTML, CSS
+- Databases: MySQL, PostgreSQL, MongoDB
+- Tools: Git, Docker, Jenkins
+- Cloud: AWS (EC2, S3)
+- APIs: RESTful API development
+
+Experience:
+Software Developer | ABC Tech Pvt Ltd | 2021 – Present
+- Developed REST APIs and integrated them with front-end applications.
+- Built reusable Django modules and managed PostgreSQL databases.
+- Used Docker for containerization and deployed apps on AWS EC2.
+
+Education:
+B.Tech in Computer Science, XYZ University, 2020

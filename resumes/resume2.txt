@@ -1,0 +1,22 @@
+Priya Singh
+Backend Developer
+Email: priya.singh@example.com | Phone: +91-9123456789
+
+Professional Summary:
+Backend Developer with 2 years of experience in server-side development. Comfortable working with databases and APIs. Learning Python frameworks actively.
+
+Technical Skills:
+- Languages: Python, PHP, JavaScript
+- Databases: MySQL, SQLite
+- Frameworks: Flask (basic), Laravel
+- Tools: Git, Postman
+
+Experience:
+Junior Developer | WebWorks India | 2022 – Present
+- Built backend scripts in Python and PHP for custom applications.
+- Worked with SQLite and MySQL for internal tools.
+- Contributed to API testing and documentation.
+
+Education:
+B.Sc. in Information Technology, DEF College, 2021
+

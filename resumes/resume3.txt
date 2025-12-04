@@ -1,0 +1,19 @@
+Rahul Kumar
+UI/UX Designer
+Email: rahul.kumar@example.com | Phone: +91-9988776655
+
+Professional Summary:
+Creative and detail-oriented UI/UX Designer with 4 years of experience designing engaging user interfaces for web and mobile platforms.
+
+Technical Skills:
+- Design: Adobe XD, Figma, Photoshop
+- Frontend: HTML, CSS, JavaScript (basic)
+- Tools: Trello, Slack, Jira
+
+Experience:
+UI/UX Designer | Creative Labs | 2020 – Present
+- Designed web app interfaces with a focus on usability and aesthetics.
+- Collaborated with developers to implement responsive designs.
+
+Education:
+B.Des. in Visual Communication, LMN Institute, 2019

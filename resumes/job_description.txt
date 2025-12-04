@@ -1,0 +1,24 @@
+We are seeking a skilled Python Developer to join our dynamic team.
+
+Responsibilities:
+- Design, develop, and maintain robust and scalable Python applications.
+- Write reusable, testable, and efficient code.
+- Integrate user-facing elements with server-side logic.
+- Implement security and data protection features.
+- Collaborate with front-end developers, data scientists, and other team members.
+
+Requirements:
+- Strong proficiency in Python, with a good understanding of Python frameworks such as Django or Flask.
+- Familiarity with front-end technologies like HTML, CSS, and JavaScript.
+- Experience with databases such as MySQL, PostgreSQL, or MongoDB.
+- Understanding of RESTful APIs and integration.
+- Ability to write clean and readable code.
+- Strong problem-solving skills and attention to detail.
+
+Preferred:
+- Experience with cloud platforms like AWS or Azure.
+- Knowledge of containerization using Docker.
+- Exposure to CI/CD pipelines.
+
+Education:
+- Bachelor’s degree in Computer Science, Engineering, or a related field.
